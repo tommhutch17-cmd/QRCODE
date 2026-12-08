@@ -2,26 +2,32 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>You've been pranked — simulation</title>
+<title>Terminal // sequence complete</title>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px;background:#090f16;color:#eef5f6;font-family:system-ui,sans-serif}main{width:min(100%,560px);padding:clamp(24px,5vw,42px);background:#111d28;border:1px solid #304352;border-radius:20px;box-shadow:0 24px 90px #0006}.label{font:700 14px ui-monospace,monospace;letter-spacing:.1em;color:#86efac}h1{font-size:clamp(28px,7vw,42px);line-height:1.08;letter-spacing:-.04em;margin:22px 0}aside{padding:18px;border:1px solid #43845b;background:#142e22;border-radius:10px;line-height:1.6}aside strong{display:block;color:#a6f6bf;font-size:21px}h2{font-size:16px;margin-top:28px}dl{font-size:16px;line-height:1.5}dl div{padding:12px 0;border-bottom:1px solid #2b3a46;display:flex;justify-content:space-between;gap:20px}dt{color:#acbdca}dd{margin:0;text-align:right;overflow-wrap:anywhere}.note{font-size:14px;color:#acbdca;line-height:1.6;margin-bottom:0}@media(max-width:380px){dl div{display:block}dd{text-align:left;margin-top:4px}}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:20px;background:#030705;color:#9affb0;font:16px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;background-image:linear-gradient(#13ff6810 1px,transparent 1px),linear-gradient(90deg,#13ff6810 1px,transparent 1px);background-size:48px 48px}main{position:relative;isolation:isolate;width:min(100%,680px);padding:clamp(22px,5vw,44px);border:1px solid #3b8751;background:#050e09;box-shadow:0 0 80px #24ff6015;overflow:hidden}main:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 3px,#0003 3px 4px);z-index:-1}header{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #275636;padding-bottom:18px;font-size:14px;letter-spacing:.08em;color:#66b87e}.tag{color:#b0ffc2}h1{font-size:clamp(28px,6.5vw,44px);line-height:1.16;letter-spacing:-.045em;text-transform:uppercase;margin:30px 0 24px;color:#d4ffdd;text-shadow:0 0 22px #4fff6850;animation:glitch .28s steps(2) 2}h2{font-size:24px;line-height:1.3;color:#d4ffdd;margin:0 0 12px}p{margin:0 0 18px}.sequence{overflow:hidden;animation:close 0s 4s forwards}.console{color:#79d993;min-height:142px;margin:24px 0}.line{opacity:0;animation:line .15s forwards}.line:nth-child(2){animation-delay:.8s}.line:nth-child(3){animation-delay:1.6s}.line:nth-child(4){animation-delay:2.4s}.line:nth-child(5){animation-delay:3.2s}.meter{height:8px;background:#14351e;overflow:hidden}.meter:before{content:"";display:block;height:100%;background:#74ff99;transform-origin:left;animation:progress 4s linear forwards}.reveal{visibility:visible;animation:reveal 4s steps(1,end);border-left:3px solid #7dff9d;padding-left:20px}.details{margin-top:24px;border-top:1px solid #275636;padding-top:20px;color:#92b89d;font-size:14px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0;color:#a8f4bc}.fields span{border:1px solid #244d30;padding:10px}.foot{font-size:14px;color:#7e9f88;margin:24px 0 0}@keyframes line{to{opacity:1}}@keyframes progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes close{to{display:none}}@keyframes reveal{from{visibility:hidden;max-height:0;overflow:hidden;margin:0}to{visibility:visible;max-height:none}}@keyframes glitch{0%{transform:translateX(-2px);text-shadow:2px 0 #48ffd5,-2px 0 #7a76ff}100%{transform:translateX(0)}}@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important}.sequence{display:none}.reveal{visibility:visible}}@media(max-width:400px){header{font-size:12px}.fields{grid-template-columns:1fr}}
 </style>
 </head>
 <body><main>
-<p class="label">SIMULATED USB PRANK</p>
+<header><span>TERMINAL // 0x7F</span><span class="tag">LOCAL SEQUENCE</span></header>
 <h1>Thank you for your information.</h1>
-<aside><strong>You've been pranked.</strong>This is a fictional demonstration. This page does not scan your device or collect your personal information.</aside>
-<h2>Fictional sample fields — not your details</h2>
-<dl>
-<div><dt>Full name</dt><dd>Alex Example</dd></div>
-<div><dt>Mobile number</dt><dd>07700 900123 (sample)</dd></div>
-<div><dt>Email address</dt><dd>alex@example.com</dd></div>
-<div><dt>Home address</dt><dd>123 Fictional Street</dd></div>
-<div><dt>Banking information</dt><dd>NOT ACCESSED</dd></div>
-<div><dt>Saved passwords</dt><dd>NOT ACCESSED</dd></div>
-</dl>
-<p class="note">No forms, scripts, cookies or analytics are included. All details above are made up. The hosting provider may keep standard web access logs.</p>
+<section class="sequence" aria-hidden="true">
+<div class="console">
+<div class="line">&gt; Initialising terminal...</div>
+<div class="line">&gt; Loading sample records...</div>
+<div class="line">&gt; Rendering identity fields...</div>
+<div class="line">&gt; Verifying sequence integrity...</div>
+<div class="line">&gt; Sequence complete. █</div>
+</div><div class="meter"></div>
+</section>
+<section class="reveal">
+<h2>You've been pranked.</h2>
+<p>That was a simulated scan. Nothing was accessed or stolen, and this page does not collect your personal information.</p>
+<div class="details">FICTIONAL SAMPLE RECORD
+<div class="fields"><span>Name: Alex Example</span><span>Email: alex@example.com</span><span>Bank details: NOT ACCESSED</span><span>Passwords: NOT ACCESSED</span></div>
+No device scan. No forms. No tracking scripts.</div>
+</section>
+<p class="foot">Visual simulation only. The hosting provider may keep standard web access logs.</p>
 </main></body></html>
